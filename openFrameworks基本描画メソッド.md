@@ -1,12 +1,12 @@
 #2D
-ofLine
-ofTriangle
-ofRect
-ofCircle
-ofEllipse
-ofDrawBitmapString
+ofLine  
+ofTriangle  
+ofRect  
+ofCircle  
+ofEllipse  
+ofDrawBitmapString  
 
 #3D
-ofDrawSphere
-ofDrawBox
-ofDrawCone
+ofDrawSphere  
+ofDrawBox  
+ofDrawCone  
